@@ -1,0 +1,19 @@
+{
+  "$description": "원시(primitive) 팔레트. 실험용 값이며 Figma/코드와 맞춰 바꾸면 됩니다.",
+  "neutral": {
+    "0": { "value": "#FFFFFF", "type": "color" },
+    "100": { "value": "#F3F4F6", "type": "color" },
+    "500": { "value": "#6B7280", "type": "color" },
+    "900": { "value": "#111827", "type": "color" }
+  },
+  "brand": {
+    "50": { "value": "#EFF6FF", "type": "color" },
+    "500": { "value": "#3B82F6", "type": "color" },
+    "700": { "value": "#1D4ED8", "type": "color" }
+  },
+  "status": {
+    "success": { "value": "#16A34A", "type": "color" },
+    "warning": { "value": "#CA8A04", "type": "color" },
+    "danger": { "value": "#DC2626", "type": "color" }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$description": "의미(semantic) 컬러. primitive 토큰을 참조합니다 (참조 표기는 빌드/도구에서 해석 가능).",
+  "surface": {
+    "canvas": { "value": "{primitive.neutral.0}", "type": "color" },
+    "muted": { "value": "{primitive.neutral.100}", "type": "color" }
+  },
+  "text": {
+    "primary": { "value": "{primitive.neutral.900}", "type": "color" },
+    "secondary": { "value": "{primitive.neutral.500}", "type": "color" }
+  },
+  "action": {
+    "primary": { "value": "{primitive.brand.500}", "type": "color" },
+    "primary-hover": { "value": "{primitive.brand.700}", "type": "color" }
+  },
+  "feedback": {
+    "success": { "value": "{primitive.status.success}", "type": "color" },
+    "warning": { "value": "{primitive.status.warning}", "type": "color" },
+    "danger": { "value": "{primitive.status.danger}", "type": "color" }
+  }
+}
